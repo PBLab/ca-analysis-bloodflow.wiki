@@ -4,7 +4,7 @@ The class `VascOccAnalysis`, located inside `vasc_occ_analysis.py`, is the main 
 ## Goal
 The script will take analyzed CaImAn data that was acquired with a vascular occluder in place. The pipeline is capable of handling any data files of the shape
 
-    `BEFORE PERTURBATION -------- PERTURBATION -------- AFTER PERTURBATION`
+    BEFORE PERTURBATION -------- PERTURBATION -------- AFTER PERTURBATION
 
 The script finds all files from a certain experiment in a folder, for example several FOVs of a single mouse, and processes them in the following manner:
 
@@ -71,7 +71,7 @@ Acquisition frame rate. The script reads it from the ScanImage-generated TIF, bu
 After examination of the result, it sometimes appear that some cells are "too" active. We can remove them from all the statistical computation by including their ID in this list.
 #### `with_analog` (`bool`)
 Whether the data was taken alongside analog data. If so the code will be able to slice it accordingly.
-#### `num_of_channels (`int`)
+#### `num_of_channels` (`int`)
 Number of channels originally recorded in the TIF stack.
 
-After creating the object, analysis is run using the `vasc.run()` method.
+After creating the object, analysis is run using the `vasc.run()` method. The `vasc` object can be used to re-run the analysis, access the generated "raw" data, and so forth.
