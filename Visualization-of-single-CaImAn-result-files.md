@@ -1,0 +1,1 @@
+A simple GUI to visualize CaImAn result files is included in the `visualize_ep_results.ipynb` Jupyter Notebook. Once you're able to run the notebook file (PyCharm can also do it!) you have to input the proper filename of the `.npz` file and run the cells. You'll see a small slider that lets you view each cell's dF/F trace.
