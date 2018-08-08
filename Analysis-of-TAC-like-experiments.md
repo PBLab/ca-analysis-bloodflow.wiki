@@ -6,6 +6,8 @@ This repository contains several files directed at performing general analysis t
 
 The general outline of the algorithm is to find all relevant FOVs. Relevant FOVs are ones that contain the analyzed fluorescence data, as well as an analog recording. It then iterates over each FOV, analyzing it separately (this is done by the `SingleFovParser` class), creating these mentioned slices for that specific FOV of that specific mouse. The next step is to "concatenate" all of these individual objects into a single `xarray.Dataset`. This `Dataset` has indices pointing back to the origin of the data (mouse ID, day of experiment, condition and FOV), so that none of the metadata is lost. After the creation of the large `Dataset`, further analysis and display can be done.
 
+# Usage
+
 To run the basic algorithm one uses the `clacium_over_time.py` file, and the `CalciumAnalysisOverTime` class in it. This class only requires a foldername to get started. However, you can supply a specific glob string to match only certain `.tif` stacks in that folder. To start parsing the files, you should call the `run_batch_of_timepoints()` method.
 
 # Metadata
