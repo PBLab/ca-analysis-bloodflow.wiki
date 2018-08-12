@@ -11,5 +11,5 @@ Uses the `peakutils` package to analyze the fluorescent trace of dF/F matrices. 
 ## `scatter_spikes`
 Creates a scatter plot in which each cell's dF/F is a row, and the detected peaks are shown as dots on the individual traces. The method requires both the raw dF/F data and the spike timing data that was calculated using the `locate_spike` method.
 
-# `plot_mean_vals`
+## `plot_mean_vals`
 Computes a mean rolling window across all cells. Input data can either be the raw dF/F trace, creating an output of the mean dF/F value over time for an "average" cell, or the spike timings matrix, creating the rolling mean spike rate over the entire FOV.
