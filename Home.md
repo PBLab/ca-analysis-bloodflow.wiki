@@ -1,6 +1,6 @@
 This repository is an assortment of classes and functions that are designed to allow quick and easy analysis of calcium and vascular data. Use cases include:
 
-1. Running CaImAn on a timelapse movie.
+1. Running CaImAn (our standard calcium analysis pipeline) on a timelapse movie.
 2. Display results from CaImAn.
 3. Associating between vasculature and active cells, before or after analyzing their calcium trace.
 4. Manually marking neurons to receive their fluorescent trace.
