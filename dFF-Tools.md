@@ -10,17 +10,17 @@ Uses the `peakutils` package to analyze the fluorescent trace of dF/F matrices. 
 
 ## `scatter_spikes`
 Creates a scatter plot in which each cell's dF/F is a row, and the detected peaks are shown as dots on the individual traces. The method requires both the raw dF/F data and the spike timing data that was calculated using the `locate_spike` method.
-![Scatter plot](images/scatter.png)
+![Scatter plot](https://github.com/PBLab/python-ca-analysis-bloodflow/blob/master/images/scatter.png)
 
 ## `plot_mean_vals`
 Computes a mean rolling window across all cells. Input data can either be the raw dF/F trace, creating an output of the mean dF/F value over time for an "average" cell, or the spike timings matrix, creating the rolling mean spike rate over the entire FOV.
 
 # `display_heatmap`
 Shows an "image" of the activity of cells over time, each row being a cell, columns representing time, and the dF/F value is the brightness of the image. Accepts an "epoch" argument for the title, and a downsampling factor.
-![Heatmap](images/heatmap.png)
+![Heatmap](https://github.com/PBLab/python-ca-analysis-bloodflow/blob/master/images/heatmap.png)
 
 ## `display_cell_excerpts_over_time`
 Shows a "mosaic" of cells over time, as their calcium activity changes. Requires an `.npz` file with the CaImAn results and the path to the original `.tif` stack. You can also supply the specific indices you wish to view (if you have some cells which were co-labeled with a morphological marker, for example). You can also supply the expected cell radius in pixels. Other parameters are self-explanatory.
-![Mosaic](images/mosaic.png)
+![Mosaic](https://github.com/PBLab/python-ca-analysis-bloodflow/blob/master/images/mosaic.png)
 
 
