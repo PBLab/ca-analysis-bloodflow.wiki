@@ -15,8 +15,8 @@ Creates a scatter plot in which each cell's dF/F is a row, and the detected peak
 ## `plot_mean_vals`
 Computes a mean rolling window across all cells. Input data can either be the raw dF/F trace, creating an output of the mean dF/F value over time for an "average" cell, or the spike timings matrix, creating the rolling mean spike rate over the entire FOV.
 
-# `display_heatmap`
-Shows an "image" of the activity of cells over time, each row being a cell, columns representing time, and the dF/F value is the brightness of the image. Accepts an "epoch" argument for the title, and a downsampling factor.
+## `display_heatmap`
+Shows an "image" of the activity of cells over time, each row being a cell, columns representing time, and the dF/F value is the brightness of the image. Accepts an "epoch" argument for the title, a downsampling factor and the recording's FPS.
 ![Heatmap](https://github.com/PBLab/python-ca-analysis-bloodflow/blob/master/images/heatmap.png)
 
 ## `display_cell_excerpts_over_time`
