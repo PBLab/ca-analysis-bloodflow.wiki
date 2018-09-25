@@ -23,4 +23,5 @@ Shows an "image" of the activity of cells over time, each row being a cell, colu
 Shows a "mosaic" of cells over time, as their calcium activity changes. Requires an `.npz` file with the CaImAn results and the path to the original `.tif` stack. You can also supply the specific indices you wish to view (if you have some cells which were co-labeled with a morphological marker, for example). You can also supply the expected cell radius in pixels. Other parameters are self-explanatory.
 ![Mosaic](https://github.com/PBLab/python-ca-analysis-bloodflow/blob/master/images/mosaic.png)
 
-
+## `draw_rois_over_cells`
+For a given `.tif` stack, find the analyzed ROIs that CaImAn generated and draw their contours around the cells. Also adds a small number label next to each component.
