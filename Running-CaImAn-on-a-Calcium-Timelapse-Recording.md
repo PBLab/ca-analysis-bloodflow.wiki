@@ -39,7 +39,7 @@ Currently the preferred way to run CaImAn is in the `power8` server, a cluster o
 5. Leave the `fnames` variable as `None`.
 6. You can change the `glob` variable to be whatever you wish. You should usually write a simple `*.tif`, though.
 7. Save the file an close the editor.
-8. _Run CaImAn:_ write qsub -q pablo CaImAn/run_caiman_power8.sh`. This tells the cluster to start doing its job.
+8. _Run CaImAn:_ write `qsub -q pablo CaImAn/run_caiman_power8.sh`. This tells the cluster to start doing its job.
 
 ## Monitoring the run
 Immediately after the previous `qsub` command, you were supposed to receive a message in the terminal such as the following: `1698925.power8.tau.ac.il`. The first number is the `JobID` of this process. To check on the servers, write `qstat 1698925`. It should print a table with a few parameters on this run. Their values are usually less important - it's only essential that you receive a table back. If you receive a message like `qstat: Unknown Job Id 1698925.power8.tau.ac.il` you either typed in the wrong number, or that there was a problem. If you're convinced the number is right, type `ls` to see the files in your current folder. If you see a file name `run_caiman_power8.sh.e1698925` it means that there was an error running CaImAn. Type `cat run_caiman_power8.sh.e1698925` and look at the bottom of the printout to discover what went wrong. If you can debug it yourself - that's amazing, you should feel really good about yourself. Else - contact Pablo/Hagai for guidance.
