@@ -5,7 +5,7 @@ CaImAn is a Python framework that requires as its input a `tif` file, containing
 
 Our lab uses a slightly modified CaImAn scripts which contain improvements to the more technical parts of the framework, like running more than one recording with a single command, or automatically separate spectral channels. None of the "interesting" functionalities, including the main algorithm, have changed.
 
-Currently the preferred way to run CaImAn is in the `power8` server, a cluster of servers offered by TAU which in which we rent a few cores, some RAM and some disk space. If, for some reason, you wish to perform the analysis on a different server, please contact Hagai.
+Currently the preferred way to run CaImAn is in the `power8` server, a cluster of servers offered by TAU in which we rent a few cores, some RAM and some disk space. If, for some reason, you wish to perform the analysis on a different server, please contact Hagai.
 
 ## Preparations
 1. Have all your data that you wish to analyze in a single folder. It can be divided to sub-folders inside this parent directory.
@@ -35,7 +35,7 @@ Currently the preferred way to run CaImAn is in the `power8` server, a cluster o
     * `gSig`: Size of the *radius* of cells in pixels. The structure is `[x, y]`, where `x` is the size in the `x` dimension, and `y` is the size in the `y` dimension. Cells are usually symmetric, so keep `x == y`. This parameter is very important, so if you don't know the radius length in pixels, open one of your stacks in Fiji and find out. If the stack is too big to open on your computer, go back to the previous terminal window (the one that granted you access to our server) and simply type in `fiji`).
     * `min_SNR`: Another method to control the number of output components. The standard value is `2.5`, but if you'll reduce it you'll find more cells.
 3. Save the changes and close the editor.
-4. We'll now point the server to the folder containing the data. Type `gedit CaImAn/demos/general/mutlifile_demo_pipe.py`. The editor will now display a custom Python script we wrote that handles your data. Scroll to line 17, where you'll file a `foldername` variable. Change its value so that it points to your directory. In our example, it will look like `'/pblab/pblab/Hagai/VIP_experiment_010119'`. Notice the necessary double `pblab`.
+4. We'll now point the server to the folder containing the data. Type `gedit CaImAn/demos/general/multifile_demo_pipe.py`. The editor will now display a custom Python script we wrote that handles your data. Scroll to line 17, where you'll file a `foldername` variable. Change its value so that it points to your directory. In our example, it will look like `'/pblab/pblab/Hagai/VIP_experiment_010119'`. Notice the necessary double `pblab`.
 5. Leave the `fnames` variable as `None`.
 6. You can change the `glob` variable to be whatever you wish. You should usually write a simple `*.tif`, though.
 7. Save the file an close the editor.
