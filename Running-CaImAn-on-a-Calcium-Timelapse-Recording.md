@@ -38,7 +38,8 @@ Currently the preferred way to run CaImAn is in the `power8` server, a cluster o
 3. Save the changes and close the editor.
 4. We'll now point the server to the folder containing the data. Type `gedit CaImAn/demos/general/multifile_demo_pipe.py`. The editor will now display a custom Python script we wrote that handles your data. Scroll to line 17, where you'll file a `foldername` variable. Change its value so that it points to your directory. In our example, it will look like `'/pblab/pblab/Hagai/VIP_experiment_010119'`. Notice the necessary double `pblab`.
 5. Leave the `fnames` variable as `None`.
-6. You can change the `glob` variable to be whatever you wish. You should usually write a simple `*.tif`, though.
+6. You can change the `glob` variable to be whatever you wish. You should usually write a simple `*.tif`, though, which means "go through the directory and all sub-directories and find all files that end with `.tif`".
+7. If your data has two channels, assert that `dual_channel = True`. The first channel will be analyzed in CaImAn. Else, write `dual_channel = False`.
 7. Save the file an close the editor.
 8. _Run CaImAn:_ write `qsub -q pablo CaImAn/run_caiman_power8.sh`. This tells the cluster to start doing its job.
 
