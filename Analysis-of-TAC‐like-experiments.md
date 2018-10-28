@@ -12,7 +12,7 @@ The class responsible for this part of the analysis is `CalciumAnalysisOverTime`
 
 # Analysis of Aggregated Data
 
-After the daily DataArrays were created, further analysis can be run using the `CalciumReview` class in the `calcium_over_time.py` file. This class has several public methods that can be used to produce metric regarding the sliced data. They usually require a specific "epoch" to be calculated on, i.e. only spontaneous activity, or only during running. These methods produce `matplotlib` plots and the processed data they create is saved as an attribute of the class.
+After the daily DataArrays were created, further analysis can be run using the `CalciumReview` class in the `calcium_trace_analysis.py` file. This class has several public methods that can be used to produce metric regarding the sliced data. They usually require a specific "epoch" to be calculated on, i.e. only spontaneous activity, or only during running. These methods produce `matplotlib` plots and the processed data they create is saved as an attribute of the class.
 
 # Usage
 
@@ -22,7 +22,7 @@ To run the basic algorithm one uses the `clacium_over_time.py` file, and the `Ca
 If you already have existing `.nc` files use the `generate_da_per_day` method to only create the "daily DataArrays", which are files named `data_of_day_x.nc` that aggregate all of the data gathered in that day. These files are usually located in the parent directory of the data and are typically quite large. They are the basis of any further analysis which can be run.
 
 ## Analysis
-Create an instance of CalciumReview with the foldername containing the mentioned daily DataArrays. This object creation will produce and print a list of the detected daily DataArrays. Then you can use the public method `apply_analysis_funcs` to analyze the daily data. This is a special method that receives a list of functions that can run on the data 
+Create an instance of `CalciumReview` with the foldername containing the mentioned daily DataArrays. This object creation will produce and print a list of the detected daily DataArrays. Then you can use the public method `apply_analysis_funcs` to analyze the daily data. This is a special method that receives a list of functions that can run on the data 
 
 ### `dff_auc_over_time(epoch='spont')`
 Calculates the area under the curve of the dF/F traces during that specific epoch. Returns its results into `self.auc_data`, which is a `pd.DataFrame` containing a column for the results in each condition (hyper\hypo) as well as the STD of the measurement.
