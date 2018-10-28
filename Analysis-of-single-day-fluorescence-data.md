@@ -12,7 +12,16 @@ The entry point to the analysis is through the `CalciumAnalysisOverTime()` class
 3. The first thing to do is to set the parent folder containing the data. You should see the `folder = Path(r'')` line there. Write the name of the parent folder between the two `'`. For example: `folder = Path(r'/data/David/THY1_GCAMP_202020'). Notice the leading `/`. Leave the two next lines untouched: `assert folder.exists()` and `res = CalciumAnalysisOverTime(foldername=folder, serialize=True)`.
 The next couple of lines define the `regex` variable. Please consult Hagai on what to do with it exactly if your Python skills don't allow you to follow it around and see what it does.
 4. The next line runs the code: `res.run_batch_of_timepoints(**regex)`.
-5. If everything is set run the code. Right click on the editor and click "Run Python File in Terminal". This will take a while, so keep your computer connected and go do something else.
+5. The next line is commented out (i.e. starts with `#`). It should be commented out when you've already generated the `.nc` file per recording. Leave it commented out if this is the first time you're running this analysis on this specific data.
+6. If everything is set run the code. Right click on the editor and click "Run Python File in Terminal". This will take a while, so keep your computer connected and go do something else.
 
 ## Analyzing the analysis
-By the end of the run each recording should have an accompanying `.nc` file. If one of them is missing please look for errors in the terminal window. If you don't see any, or you do but unsure of what to do with it, please contact Hagai. In addition, another `.nc` file should've been generated in that parent folder, called `data_of_day_X.nc`. This file contains the aggregated results from all recordings, and we'll use it to display the results.
+By the end of the run each recording should have an accompanying `.nc` file. If one of them is missing please look for errors in the terminal window. If you don't see any, or you do but unsure of what to do with it, please contact Hagai. In addition, another `.nc` file should've been generated in that parent folder, called `data_of_day_X.nc`. This file contains the aggregated results from all recordings, and we'll use it to analyze display the results.
+
+The class used to analyze this (final) `.nc` file is `CalciumReview()`, located in `calcium_trace_analysis.py`. 
+1. Scroll to its bottom.
+2. The input for the class is foldername containing the file `data_of_day_X.nc`, and it should be similar to the format from the previous script (`Path(r'/path/to/folder')`). 
+3. Instantiate the class using `ca = CalciumReview(folder)`.
+4. Define which specific analysis functions you would like to call on the data. The list of functions can be found in the `AvailableFuncs` enum, but the default choice (which should already be present in the file) is all functions.
+5. Define the epoch you'd like to analyze - 'spont', 'stim', 'all', 'run', etc.
+6. Call `ca.apply_analysis_func(analysis_methods, epoch)
