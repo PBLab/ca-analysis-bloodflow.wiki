@@ -1,6 +1,6 @@
 A simple GUI to visualize CaImAn result files is included in the `visualize_ep_results.ipynb` Jupyter Notebook. 
 
-1. Connect to our server: `ssh -X my_username@132.66.42.105`
+1. Connect to our server: `ssh -X my_username@132.66.42.105` and write the following in the terminal:
 2. `source activate py36pysight`
 3. `cd /data/MatlabCode/PBLabToolkit/CalciumDataAnalysis/python-ca-analysis-bloodflow/ca_analysis`
 4. `jupyter notebook`
