@@ -19,7 +19,7 @@ Since CaImAn is a resource hog, we (almost) never run it on our own server ("Cor
 4. **Copy** the data folder to the following folder: /mnt/pblabfs/pblab/<YOUR NAME>. To access this folder, open the "Files" app on the VNC session and click the "Other locations" button. Then click on "Computer" and the folder "mnt" should be there. You can also your data to a sub-folder inside the mentioned folder. This means that if your data folder is called ``june12-gcamp6-mouse1`` then the final data folder is ``/mnt/pblabfs/pblab/<YOUR NAME>/june12-gcamp6-mouse1``.
 5. In the VNC session click the "Activities" button on the top left side of the screen and type in "CaImAn Analysis". Click the app that pops up.
 6. In the GUI, enter all of the required parameters. Note that the "foldername" field is the name of the folder that your data is in, without all of the prefixes. In the above example, that would be "<YOUR NAME>/june12-gcamp6-mouse1", but it can also simply be "<YOUR NAME>" - no "/mnt/pblabfs" is needed.
-7. Click the "Run CaImAn" button. Nothing will happen (at least currently), but if you look in the folder again you'll start seeing the result files popping up.
+7. Click the "Run CaImAn" button. The job number should appear below. After a few minutes if you look in the folder again you'll start seeing the result files popping up.
 8. If everything went well each file should now be accompanied by a few more files:
    a. A file containing only the data channel, its name ending with ``*CHANNEL_X.tif``.
    b. A file containing the motion-corrected data, its name endin with ``*CHANNEL_X_els__d1_*.mmap``.
