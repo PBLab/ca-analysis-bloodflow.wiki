@@ -7,7 +7,7 @@ As you may already know, this repository contains functions desgined to analyze 
 CaImAn Analysis Pipeline
 ------------------------
 
-Since CaImAn is a resource hog, we (almost) never run it on our own server ("Cortex", located at ``cortex.tau.ac.il``). Instead, we'll use Cortex to look at the data, obtain a few key parameters that CaImAn needs in order to run well, and then run the actual code on the power8 server (``powerlogin.tau.ac.il``). 
+Since CaImAn is a resource hog, we (almost) never run it on our own server ("Cortex", located at ``cortex.tau.ac.il``). Instead, we'll use Cortex to look at the data, obtain a few key parameters that CaImAn needs in order to run well, and then run the actual code on the power8 server (``power9login.tau.ac.il``). 
 
 1. Open a VNC session to ``cortex.tau.ac.il`` and connect to it.
 2. Move all the data you wish to analyze to a single folder. 
@@ -22,9 +22,9 @@ Since CaImAn is a resource hog, we (almost) never run it on our own server ("Cor
 7. Click the "Run CaImAn" button. The job number should appear below. After a few minutes if you look in the folder again you'll start seeing the result files popping up.
 8. If everything went well each file should now be accompanied by a few more files:
    a. A file containing only the data channel, its name ending with ``*CHANNEL_X.tif``.
-   b. A file containing the motion-corrected data, its name endin with ``*CHANNEL_X_els__d1_*.mmap``.
+   b. A file containing the motion-corrected data, its name ending with ``*CHANNEL_X_els__d1_*.mmap``.
    c. Two results files, one ending with ``.npz`` and the other with ``.hdf5``.
-9. Issues with the run will be written to a file inside ``/mnt/pblabfs/pblab/caiman_scripts``. To view these issues write in the terminal ``cat /mnt/pblabfs/pblab/caiman_scripts/XXXX.power8.tau.ac.il.ER``, where ``XXXX`` is the job number. If you have no idea what was the problem please consult someone who might.
+9. Issues with the run will be written to a file inside ``/mnt/pblabfs/pblab/caiman_scripts``. To view these issues write in the terminal ``cat /mnt/pblabfs/pblab/caiman_scripts/XXXX.power9.tau.ac.il.ER``, where ``XXXX`` is the job number. If you have no idea what was the problem please consult someone who might.
 10. Assuming everything worked out - back in the VNC session (if you left it), **move** these new files from their current folder back to your data folder. We don't want to cog up the ``/mnt/pblabfs/pblab`` disk.
 11. You probably want to view the results. Press the "Activies" button on the top left part of your VNC screen, and in the search bar write "caiman". An icon should appear named ``CaImAn GUI``. Click on it, and after a few seconds you should see a dialoge screen that asks you for a results file name. Point it to the file ending with ``.hdf5``. Then it will ask for the data - point it to the ``.mmap`` file. After it loads it up you should see a GUI that let's you inspect the components CaImAn found and even add and remove new ones.
 12. Congratulations - you're done.
